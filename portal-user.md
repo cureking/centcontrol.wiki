@@ -3,7 +3,7 @@
 ####1.登录
 
 
-**/user/login.do**  post(代码需要post方式请求),开放get，方便调试
+**/user/login.do**  post(代码需要post方式请求),开放get，方便调试。已进行Restful处理
 
 > request
 
